@@ -15,6 +15,14 @@ ios10+ 会失效、解决的方式使用js监听缩放，微信下倒是没问�
     `}`
 `}, false);`
 
+* 设置图标 link图标
+
+设置各种link标签。兼容ie8- 和 ios所有设备大小；
+
+ [link图标的所有设置](https://bitsofco.de/all-about-favicons-and-touch-icons/)
+
+
+
 * 设置状态栏的背景色；只有ios有效// 不过目前已经不支持了；ios10亲测不支持了；
 
 * 忽略将数字识别成电话/email等
